@@ -1,7 +1,7 @@
 {
-  "version": "0.0.49",
+  "version": "0.0.50",
   "downloadFile": "SCA_GMS_Setup_{version}.exe",
-  "releasedAt": "2026-12-22",
+  "releasedAt": "2026-12-23",
   "sizeBytes": 4246016,
-  "sha256": "63025015d15c45271a8c8c5a9ebf43bc0b7134e37a89e929fba79c55bd12c17b"
+  "sha256": "95cf0ae375cfaf1d481a8055ee6dff159048896fcf9713d3eed9e512a68a13e7"
 }
